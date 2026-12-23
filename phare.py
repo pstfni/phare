@@ -35,7 +35,8 @@ FEEDS = {
     "Chip Huyen": ("https://huyenchip.com/feed.xml", "AI"),
     "Eugene Yan": ("https://eugeneyan.com/feed.xml", "AI"),
     "Simon Willison": ("https://simonwillison.net/atom/everything/", "AI"),
-    "Stéphane Robert": ("https://blog.stephane-robert.info/index.xml", "Ops")
+    "Stéphane Robert": ("https://blog.stephane-robert.info/index.xml", "Ops"),
+    "Nathan Lambert": ("https://www.interconnects.ai/archive?sort=new", "AI")
 }
 HN_MIN_SCORE = 400  # Minimum score for HN stories to be included
 
